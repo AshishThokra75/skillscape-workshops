@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>User Dashboard | SkillScape Workshops</title>
+    <script
+      src="https://kit.fontawesome.com/5504638580.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/user.css" />
+  </head>
+  <body>
+    <aside
+      id="asidebar-logo"
+      class="sidebar"
+      role="navigation"
+      aria-label="Dashboard Sidebar"
+    >
+      <a href="./index.html"><h2 id="logo">SkillScape</h2></a>
+      <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">My Courses</a>
+        <a href="#">Messages</a>
+        <a href="#">Account Settings</a>
+        <a href="./signin.html">Logout</a>
+      </nav>
+    </aside>
+
+    <div class="main-content">
+      <header>
+        <div class="user-info" aria-label="Logged in user info">
+          <i class="fa-solid fa-user"></i>
+          <span id="user">Ashish Thokra</span>
+        </div>
+      </header>
+
+      <main role="main">
+        <h1>Welcome back, <span id="welcome-user">Ashish</span></h1>
+
+        <section class="stats" aria-label="User statistics">
+          <div class="stat-card" tabindex="0">
+            <h2 id="courses-enrolled">8</h2>
+            <p>Courses Enrolled</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="lessons-completed">24</h2>
+            <p>Completed Lessons</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="course-progress">92%</h2>
+            <p>Course Progress</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="certificates-earned">5</h2>
+            <p>Certificates Earned</p>
+          </div>
+        </section>
+
+        <section class="recent-activity" aria-label="Recent activity">
+          <h2>Recent Activity</h2>
+          <ul id="activity-list">
+            <!-- Populated dynamically from js-->
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

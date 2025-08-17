@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Browse Courses | SkillScape Workshops</title>
+    <script
+      src="https://kit.fontawesome.com/5504638580.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <a href="./index.html"><div class="logo">SkillScape</div></a>
+        <form class="search-bar" role="search">
+          <input
+            type="text"
+            placeholder="Search for courses..."
+            aria-label="Search courses"
+          />
+        </form>
+        <ul class="nav-links">
+          <li><a href="courses.html">Categories</a></li>
+          <li><a href="./instructor-signup.html">Teach</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="login.html">Signup</a></li>
+        </ul>
+        <button class="burger" aria-label="Menu">☰</button>
+      </nav>
+    </header>
+
+    <!-- Filters Bar -->
+    <section class="filters" aria-label="Course filters">
+      <form id="filter-form">
+        <select name="category" aria-label="Category">
+          <option value="">All Categories</option>
+          <option value="dev">Development</option>
+          <option value="cybersec">Cyber Security</option>
+          <option value="bus">Business</option>
+          <option value="design">Design</option>
+          <option value="marketing">Marketing</option>
+          <option value="finance">Finance</option>
+          <option value="photography">Photography</option>
+        </select>
+
+        <select name="price" aria-label="Price">
+          <option value="">All Prices</option>
+          <option value="free">Free</option>
+          <option value="paid">Paid</option>
+        </select>
+
+        <select name="rating" aria-label="Rating">
+          <option value="">Any Rating</option>
+          <option value="5">5+ Stars</option>
+          <option value="4">4+ Stars</option>
+          <option value="3">3+ Stars</option>
+        </select>
+
+        <button type="submit" class="btn">Filter</button>
+      </form>
+    </section>
+
+    <!-- Course Grid -->
+    <main>
+      <section class="course-grid" aria-label="Courses">
+        <!-- Course cards will be rendered here dynamically from js -->
+      </section>
+    </main>
+
+    <!-- =====For Footer ===== -->
+    <footer>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="help.html">Help</a>
+        <a href="careers.html">Careers</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+      <p>&copy; 2025 SkillScape Workshops. All rights reserved.</p>
+    </footer>
+
+    <script src="js/course.js"></script>
+  </body>
+</html>

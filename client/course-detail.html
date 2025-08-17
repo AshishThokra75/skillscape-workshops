@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course Details | SkillScape Workshops</title>
+    <script
+      src="https://kit.fontawesome.com/5504638580.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- for Header & Navigation -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <a href="./index.html"><div class="logo">SkillScape</div></a>
+        <form class="search-bar" role="search">
+          <input
+            type="text"
+            placeholder="Search for courses..."
+            aria-label="Search courses"
+          />
+        </form>
+        <ul class="nav-links">
+          <li><a href="./course.html">Courses</a></li>
+          <li><a href="./instructor-signup.html">Teach</a></li>
+          <li><a href="./login.html">Login</a></li>
+          <li><a href="./login.html">Signup</a></li>
+        </ul>
+        <button class="burger" aria-label="Menu">☰</button>
+      </nav>
+    </header>
+
+    <!--For Course Header -->
+    <section class="course-header" aria-labelledby="course-title">
+      <div class="container">
+        <h1 id="course-title">Full-Stack Web Development</h1>
+        <div class="course-meta">
+          <span class="rating" aria-label="Course rating 4.8 out of 5"
+            >⭐⭐⭐⭐⭐ (4.8)</span
+          >
+          <span class="students">1,200 students enrolled</span>
+          <div class="instructor-profile" aria-label="Instructor profile">
+            <i class="fa-solid fa-user"></i>
+            <p>Rikesh Maharjan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--For Promo Video Section -->
+    <section class="course-video">
+      <div class="container">
+        <video
+          controls
+          width="100%"
+          aria-label="Course promotional video preview"
+        >
+          <source src="videos/cyber.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <!--For Tab Section -->
+    <section class="course-tabs">
+      <div class="container">
+        <nav role="tablist" aria-label="Course details tabs" class="tabs-nav">
+          <button
+            role="tab"
+            aria-selected="true"
+            aria-controls="overview-panel"
+            id="overview-tab"
+            tabindex="0"
+            class="active"
+          >
+            Overview
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="curriculum-panel"
+            id="curriculum-tab"
+            tabindex="-1"
+          >
+            Curriculum
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="instructor-panel"
+            id="instructor-tab"
+            tabindex="-1"
+          >
+            Instructor Bio
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="reviews-panel"
+            id="reviews-tab"
+            tabindex="-1"
+          >
+            Reviews
+          </button>
+        </nav>
+
+        <div class="tabs-content">
+          <section
+            id="overview-panel"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="overview-tab"
+            class="tab-panel active"
+          >
+            <h2>Course Overview</h2>
+            <p>
+              This course will teach you full-stack web development including
+              HTML, CSS, JavaScript, Node.js, and databases.
+            </p>
+          </section>
+
+          <section
+            id="curriculum-panel"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="curriculum-tab"
+            class="tab-panel"
+          >
+            <h2>Curriculum</h2>
+            <ul class="curriculum-list">
+              <li>Introduction</li>
+              <li>Frontend Basics</li>
+              <li>Backend Development</li>
+              <li>Databases</li>
+              <li>Project Work</li>
+            </ul>
+          </section>
+
+          <section
+            id="instructor-panel"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="instructor-tab"
+            class="tab-panel"
+          >
+            <h2>Instructor Bio</h2>
+            <p>
+              Ashish Thokra is a full-stack developer with 10 years of
+              experience teaching web development.
+            </p>
+          </section>
+
+          <section
+            id="reviews-panel"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="reviews-tab"
+            class="tab-panel"
+          >
+            <h2>Reviews</h2>
+            <article class="review">
+              <p>
+                "This course helped me land a developer job!" – Anita Thokar
+              </p>
+            </article>
+            <article class="review">
+              <p>"Clear explanations and practical projects." – Kusum Tamang</p>
+            </article>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!--For Sidebar with Enrollment -->
+    <aside class="course-sidebar">
+      <div class="container">
+        <div class="price-box">
+          <h3>$49.99</h3>
+          <a href="./checkout.html"
+            ><button class="btn enroll-btn" aria-label="Enroll in course">
+              Enroll Now
+            </button>
+          </a>
+        </div>
+        <div class="what-you-learn">
+          <h4>What you'll learn</h4>
+          <ul>
+            <li>Build static and dynamic websites</li>
+            <li>Use JavaScript frameworks</li>
+            <li>Deploy web applications</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+    <!-- =====For Footer ===== -->
+    <footer>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="help.html">Help</a>
+        <a href="careers.html">Careers</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+      <p>&copy; 2025 SkillScape Workshops. All rights reserved.</p>
+    </footer>
+
+    <script src="js/course-detail.js"></script>
+  </body>
+</html>

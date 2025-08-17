@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instructor Signup | SkillScape Workshops</title>
+    <link rel="stylesheet" href="css/user.css" />
+  </head>
+  <body class="inst-body">
+    <main class="signup-container">
+      <h1>Instructor Signup</h1>
+      <form id="signup-form" novalidate>
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="expertise">Area of Expertise</label>
+        <input type="text" id="expertise" name="expertise" required />
+
+        <label for="bio">Short Bio</label>
+        <textarea id="bio" name="bio" rows="4" required></textarea>
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          minlength="6"
+        />
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input
+          type="password"
+          id="confirmPassword"
+          name="confirmPassword"
+          required
+          minlength="6"
+        />
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+    </main>
+
+    <script src="js/inst-sign.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instructor Dashboard | SkillScape Workshops</title>
+    <link rel="stylesheet" href="css/user.css" />
+  </head>
+  <body class="inst-body">
+    <aside
+      class="sidebar"
+      role="navigation"
+      aria-label="Instructor Dashboard Sidebar"
+    >
+      <a id="logo" href="./index.html"><h2>SkillScape</h2></a>
+      <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">My Courses</a>
+        <a href="#">Student Messages</a>
+        <a href="#">Account Settings</a>
+        <a href="./signin.html">Logout</a>
+      </nav>
+    </aside>
+
+    <div class="main-content">
+      <header>
+        <div class="instructor-info" aria-label="Logged in instructor info">
+          <img src="images/user1.jpg" alt="Instructor profile picture" />
+          <span id="instructorname">Ashish</span>
+        </div>
+      </header>
+
+      <main role="main">
+        <h1>Welcome back, <span>Ashish</span></h1>
+
+        <section class="stats" aria-label="Instructor statistics">
+          <div class="stat-card" tabindex="0">
+            <h2 id="courses-taught">5</h2>
+            <p>Courses Taught</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="students-enrolled">1200</h2>
+            <p>Students Enrolled</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="total-lessons">125</h2>
+            <p>Total Lessons</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="total-lessons">$95,000</h2>
+            <p>Total Income</p>
+          </div>
+          <div class="stat-card" tabindex="0">
+            <h2 id="average-rating">4.8⭐</h2>
+            <p>Average Rating</p>
+          </div>
+        </section>
+
+        <section class="courses" aria-label="Your Courses">
+          <h2>Courses Overview</h2>
+          <table id="courses-table">
+            <thead>
+              <tr>
+                <th>Course Title</th>
+                <th>Students Enrolled</th>
+                <th>Lessons</th>
+                <th>Rating</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- from js -->
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/instructor.js"></script>
+  </body>
+</html>
